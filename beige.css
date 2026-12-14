@@ -1,0 +1,38 @@
+/* Beige Calm — Reclaiming Room restyle */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap');
+:root{
+  --glass-bg:rgba(250,244,232,.72)!important;
+  --glass-border:rgba(214,192,158,.65)!important;
+  --text-dark:#4a3428!important;
+  --primary-blue:#a98a5f!important;
+  --primary-yellow:#c9a86a!important;
+  --accent:#8a6d4b!important;
+}
+body{
+  font-family:'Jost',sans-serif!important;
+  color:#4a3428!important;
+  background-image:linear-gradient(rgba(250,244,232,.55),rgba(246,236,220,.68)),url('beige-backdrop.jpg')!important;
+  background-size:cover!important;background-position:center!important;background-attachment:fixed!important;
+}
+.main-nav{background:rgba(250,244,232,.88)!important;border-bottom:1px solid rgba(214,192,158,.6)!important}
+.main-nav a{color:#5b4232!important;font-family:'Jost',sans-serif!important;letter-spacing:1.5px;text-transform:uppercase;font-size:.82rem!important}
+.main-nav a:hover,.main-nav a.active{background:#a98a5f!important;color:#fffaf0!important}
+.container{background:rgba(252,247,238,.78)!important;border:1px solid rgba(214,192,158,.7)!important;box-shadow:0 18px 50px rgba(122,92,58,.22)!important;border-radius:28px!important}
+.greeting,h1,h2{font-family:'Caveat',cursive!important;color:#6b4c35!important;font-weight:600!important;letter-spacing:.5px}
+.greeting{font-size:3.6rem!important}
+.sub-greeting{font-family:'Cormorant Garamond',serif!important;font-style:italic;font-size:1.35rem!important;color:#7a5c44!important}
+.card{background:rgba(255,251,243,.88)!important;border:1px solid rgba(214,192,158,.65)!important;border-bottom:4px solid #c9a86a!important;border-radius:20px!important}
+.card:hover{background:#fffdf7!important;box-shadow:0 14px 30px rgba(122,92,58,.18)!important}
+.card h3{font-family:'Caveat',cursive!important;font-size:2rem!important;color:#6b4c35!important}
+.card p{font-family:'Jost',sans-serif!important;color:#7a6552!important}
+.quote-box{background:rgba(250,244,232,.75)!important;font-family:'Cormorant Garamond',serif!important;font-size:1.45rem!important;color:#5b4232!important;border:1px solid rgba(214,192,158,.55)}
+button,.btn,input[type=submit]{background:#a98a5f!important;color:#fffaf0!important;border:none!important;border-radius:999px!important;font-family:'Jost',sans-serif!important;letter-spacing:1px}
+button:hover,.btn:hover{background:#8a6d4b!important}
+textarea,input,select{background:rgba(255,251,243,.92)!important;border:1px solid rgba(214,192,158,.8)!important;color:#4a3428!important;border-radius:14px!important;font-family:'Jost',sans-serif!important}
+.lang-select{color:#8a6d4b!important;font-family:'Jost',sans-serif!important}
+a{color:#8a6d4b}
+
+/* Live branch (WithGoogleIntegration) overrides */
+body{background-image:linear-gradient(rgba(250,244,232,.55),rgba(246,236,220,.68)),url('beige-backdrop.jpg')!important;background-size:cover!important;background-position:center!important;background-attachment:fixed!important}
+h1,h2,h3,.greeting,.title,.heading{font-family:'Caveat',cursive!important;color:#6b4c35!important}
+p,span,li,label,.card p{font-family:'Jost',sans-serif!important}
