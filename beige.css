@@ -36,3 +36,11 @@ a{color:#8a6d4b}
 body{background-image:linear-gradient(rgba(250,244,232,.55),rgba(246,236,220,.68)),url('beige-backdrop.jpg')!important;background-size:cover!important;background-position:center!important;background-attachment:fixed!important}
 h1,h2,h3,.greeting,.title,.heading{font-family:'Caveat',cursive!important;color:#6b4c35!important}
 p,span,li,label,.card p{font-family:'Jost',sans-serif!important}
+
+/* Homepage visibility pass */
+.main-board-wrapper{background:rgba(252,247,238,.82)!important;border:1px solid rgba(214,192,158,.75)!important;box-shadow:0 24px 60px rgba(122,92,58,.28)!important;backdrop-filter:blur(8px)}
+.greeting-title{font-family:'Caveat',cursive!important;font-size:4.2rem!important;font-weight:600!important;color:#6b4c35!important;letter-spacing:.5px!important}
+.greeting-sub{font-family:'Cormorant Garamond',serif!important;font-style:italic;font-size:1.5rem!important;color:#7a5c44!important}
+.lottie-box-wrapper{background:rgba(255,251,243,.9)!important;border:1px solid rgba(214,192,158,.6)}
+.dashboard-grid .card,.card-content h3{font-family:'Caveat',cursive!important}
+.quote-section .quote-box{font-family:'Cormorant Garamond',serif!important;font-style:italic;font-size:1.5rem!important}
