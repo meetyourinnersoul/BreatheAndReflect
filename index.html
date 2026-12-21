@@ -19,7 +19,13 @@ if(!t){s.textContent='Write a line first 🤍';return;}
 s.textContent='Saving...';const ok=await saveJournalToDrive(t);
 s.textContent=ok?'Saved to your Drive 🤍':'Sign in with Google first, then save again.';}
 </script>
-<script src="Scripts/google-login.js"></script>
+<script src="Scripts/google-login.js"></script><div style="max-width:560px;margin:22px auto 0;text-align:left">
+<button id="record-btn" onclick="toggleRecording()" style="background:transparent;color:var(--ink);border:1px solid var(--sand);padding:11px 26px;border-radius:999px;font-family:system-ui,sans-serif;font-size:14px;cursor:pointer">● Record voice journal</button>
+<button id="save-voice-btn" onclick="saveVoiceToDrive()" style="display:none;margin-left:8px;background:var(--ink);color:var(--cream);border:none;padding:11px 26px;border-radius:999px;font-family:system-ui,sans-serif;font-size:14px;cursor:pointer">Save voice to my Drive</button>
+<span id="record-status" style="margin-left:10px;font-family:system-ui,sans-serif;font-size:13px;color:var(--soft)"></span>
+<audio id="voice-playback" controls style="display:none;width:100%;margin-top:14px"></audio></div>
+<script src="Scripts/library.js"></script>
+<script src="Scripts/voice-journal.js"></script>
 </div>
 
 <section><h2>Three small ways back</h2><p class="lede">No shouting, no hustle, no overnight transformation. Dignified. Rich in the way peace is rich.</p>
@@ -36,12 +42,7 @@ s.textContent=ok?'Saved to your Drive 🤍':'Sign in with Google first, then sav
 <div class="card tool"><div class="ic">🤍</div><h3>Tracker</h3><p>Log your energy today</p><p style="margin-top:12px"><a href="#">Check in →</a></p></div>
 </div></section>
 
-<section id="meditations"><h2>One-minute meditations</h2><p class="lede">Small pauses, whenever the day feels heavy.</p>
-<div class="grid">
-<div class="card tool"><div class="ic">🕯️</div><h3>Breathe</h3><p>One breath, one true line.</p><audio controls src="Sounds/meditation-1-breathe.mp3" style="width:100%;margin-top:14px"></audio></div>
-<div class="card tool"><div class="ic">🤍</div><h3>Let go</h3><p>Releasing “I could have.”</p><audio controls src="Sounds/meditation-2-let-go.mp3" style="width:100%;margin-top:14px"></audio></div>
-<div class="card tool"><div class="ic">🌿</div><h3>Come back</h3><p>Back to yourself, gently.</p><audio controls src="Sounds/meditation-3-come-back.mp3" style="width:100%;margin-top:14px"></audio></div>
-</div></section>
+<div id="library"></div>
 <section id="watch"><div class="watch">
 <div class="eyebrow">Watch</div><h2>The Reclaiming Room</h2>
 <p>One video a week, from “I could have” to “exactly where I need to be.” Lived first, taught second.</p>
