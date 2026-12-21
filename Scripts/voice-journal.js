@@ -30,3 +30,21 @@ async function saveVoiceToDrive(){
     {method:"POST",headers:{Authorization:"Bearer "+accessToken},body:form});
   status.textContent=r.ok?"Saved to your Drive 🤍":"Save failed — try again.";
 }
+
+// Voice-to-text into the journal box
+let recognition=null, dictating=false;
+function toggleDictation(){
+  const btn=document.getElementById("mic-btn"), status=document.getElementById("record-status");
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){ status.textContent="Voice-to-text needs Chrome or Safari."; return; }
+  if(dictating){ recognition.stop(); return; }
+  recognition=new SR(); recognition.continuous=true; recognition.interimResults=true; recognition.lang="en-US";
+  const box=document.getElementById("journal-text"); const base=box.value?box.value.trim()+" ":"";
+  recognition.onresult=e=>{ let final="",interim="";
+    for(const r of e.results){ if(r.isFinal) final+=r[0].transcript; else interim+=r[0].transcript; }
+    box.value=base+final+interim; };
+  recognition.onstart=()=>{ dictating=true; btn.textContent="■ Stop dictating"; status.textContent="Listening... speak, it types for you."; };
+  recognition.onend=()=>{ dictating=false; btn.textContent="🎙 Voice to text"; status.textContent="Done 🤍 Edit, then save."; };
+  recognition.onerror=()=>{ dictating=false; btn.textContent="🎙 Voice to text"; status.textContent="Mic permission needed for voice-to-text."; };
+  recognition.start();
+}
